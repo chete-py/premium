@@ -600,7 +600,7 @@ with view1:
                     sanlam_rate = 7.25
                     sanlam_premium = (value * (sanlam_rate/100) * (days/365)) 
                     sanlam_gross_premium = ( sanlam_premium + fidelity_pvt  + car_hire)
-                elif value > 2500000 and value < 15000001:
+                elif value > 2500000:
                     sanlam_rate = 3
                     sanlam_premium = (value * (sanlam_rate/100) * (days/365)) 
                     sanlam_gross_premium = ( sanlam_premium + fidelity_pvt + car_hire)
