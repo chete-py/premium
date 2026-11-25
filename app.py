@@ -395,7 +395,7 @@ with view1:
 
             
             
-            if value < 500001:
+            if value < 600001:
                 apa_rate = 'Minimum 500K'
                 formatted_apa_gross_premium = 'NA'
                 formatted_apa_premium = 'NA'
