@@ -1401,7 +1401,7 @@ with view1:
         if st.button("Calculate MC Quote"):
             
             cannon_premium = max(value * (4.5/100), 40000)             
-            fidelity_premium = max(value * (4.8/100), 50000)
+            fidelity_premium = max(value * (4.75/100), 75000)
             icea_premium = max(value * (5/100), 40000)  
             icea_pvt = max(value * (0.35/100), 2500)
 
@@ -1518,7 +1518,7 @@ with view1:
                         <td>{value}</td> 
                         <td style="color:red">4.75%</td>
                         <td>{formatted_cannon_premium}</td>
-                        <td style="color:red">4.5%</td>
+                        <td style="color:red">4.75%</td>
                         <td>{formatted_fidelity_premium}</td> 
                         <td style="color:red">5%</td>
                         <td>{formatted_icea_premium}</td> 
