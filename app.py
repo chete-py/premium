@@ -529,7 +529,7 @@ with view1:
                 icea_premium = tent_icea_premium + loading
 
             if value > 5000000:
-                aig_rate = 3.25
+                aig_rate = 3
                 formatted_aig_premium = format_with_commas((value * (aig_rate/100) * (days/365)))
                 aig_gross_premium = ((value * (aig_rate/100) * (days/365)) + (max(value * 0.25/100, 5000)) + car_hire )
                 formatted_aig_gross_premium = format_with_commas(aig_gross_premium)
@@ -555,9 +555,7 @@ with view1:
                 elif value > 3000001 and value < 5000001:
                     aig_rate = 3.5                    
                     aig_premium = (value * (aig_rate/100) * (days/365))
-                elif value > 5000000:                   
-                    aig_rate = 3
-                    aig_premium = (value * (aig_rate/100) * (days/365))
+               
 
                 aig_gross_premium = (aig_premium + fidelity_pvt + car_hire)
                 aig_levies = aig_gross_premium * 0.0045
