@@ -556,7 +556,7 @@ with view1:
                     aig_rate = 3.5                    
                     aig_premium = (value * (aig_rate/100) * (days/365))
                 elif value > 5000000:                   
-                    aig_rate = 3.25
+                    aig_rate = 3
                     aig_premium = (value * (aig_rate/100) * (days/365))
 
                 aig_gross_premium = (aig_premium + fidelity_pvt + car_hire)
